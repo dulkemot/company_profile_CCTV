@@ -1,0 +1,6 @@
+{
+  "name": "Brait CCTV",
+  "description": "Penjualan dan jasa instalasi CCTV, jaringan IT, kontrol akses, dan pemeliharaan perangkat untuk rumah, toko, kantor, serta gudang di Kota Bandar Lampung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
